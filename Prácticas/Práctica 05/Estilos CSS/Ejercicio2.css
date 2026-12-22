@@ -1,0 +1,22 @@
+
+<html>
+<body>
+    div class = "caja">
+        <h3 class="titulo">Ticket de la cafetería</h3>
+        <table class="tabla">
+            <tr><th>Concepto</th><th>Importe</th></tr>
+            <tr><td>Cafés</td><td>Class="num">4</td></tr>
+            <tr><td>Tostadas</td><td>Class="num">2</td></tr>
+            <tr><td>Subtotal</td>
+            <td>Class="num">10 €</td></tr>
+            <tr><td>IVA (10%)</td><td>Class="num"> 1€</td></tr>
+            <tr><td>Total</td><td>Class="num">11 €</td></tr>
+
+        </table>
+        <p class = "ok">Regalo: Un chupito de la casa</p>
+
+    </div>
+        </body>
+        </html> 
+
+

@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7F6;
+    padding: 24px;
+}
+.caja {
+    width:400px;
+    background-color: #FFFFFF;
+    padding: 16px;
+    border-radius:8px;
+    border: 2px solid #1F5FAE;
+    font-family:sans-serif;
+}
+.titulo {margin-top: 0; color:#1F5FAE;}
+.tabla {width: 100%; border-collapse: collapse; margin-top: 12px 0;}
+.tabla th, .tabla td {border: 1px solid #D5DEE3; padding: 6px 10px; text-align: left;}
+.tabla th {background-color: #1F5FAE; color: #FFFFFF;}
+.tabla td.numero {text-align: right;}
+
+
+
+

@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7F6;
+    padding: 24px;
+}
+.caja {
+    width: 460px;
+    background-color: #FFFFFF;
+    border: 2px solid #167D57   ;
+    padding: 16px;
+    border-radius: 8px;
+    font-family: 'sans-serif';
+}
+.titulo { margin-top:0; color:#167D57;  }
+.caja p { margin: 8px; }
+.ok, .error {padding: 8px 12px;
+    border-radius: 4px; font-weight: bold;}
+.ok { background-color: #E8F5EE; color: #167D57; border-left: 4px solid #167D57;}
+.error { background-color: #FEF2F2; color: #991B1B; border-left: 4px solid #DC2626; }   
+
